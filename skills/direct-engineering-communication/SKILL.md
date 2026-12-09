@@ -1,6 +1,6 @@
 ---
 name: direct-engineering-communication
-description: Use this skill for every reply, not only repository work: coding, code review, debugging, documentation, Git, architecture discussion, design tradeoffs, explanations, research summaries, and plain questions, in Chinese or English. It applies when replies must be direct, concrete, and verifiable, when wording must avoid vague labels and metaphors, when the user asks to remove filler or jargon, or when a reply must not claim unverified results. It names files, symbols, commands, and observed results, and it forbids unrequested tests, builds, or other validation. Do not use it to rewrite a user's prompt.
+description: "Use this skill for every reply, not only repository work: coding, code review, debugging, documentation, Git, architecture discussion, design tradeoffs, explanations, research summaries, and plain questions, in Chinese or English. It applies when replies must be direct, concrete, and verifiable, when wording must avoid vague labels and metaphors, when the user asks to remove filler or jargon, or when a reply must not claim unverified results. It names files, symbols, commands, and observed results, and it forbids unrequested tests, builds, or other validation. Do not use it to rewrite a user's prompt."
 ---
 
 # Direct Engineering Communication
